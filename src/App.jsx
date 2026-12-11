@@ -18,40 +18,77 @@ function App() {
         </div>
       </nav>
 
-      {/* HERO */}
-      <section className="hero" id="home">
-        <div>
-          <span className="hello">✦ HELLO, WORLD!</span>
+      
+{/* HERO */}
+<section className="hero" id="home">
+  <div className="hero-content">
+    <p className="hero-tag">✦ Code meets creativity</p>
 
-          <h1>
-            Creating little
-            <br />
-            things with
-            <br />
-            <span>big ideas.</span>
-          </h1>
+    <h1>
+      Creating little
+      <br />
+      things with
+      <br />
+      <span>big ideas.</span>
+    </h1>
 
-          <p>
-            Hi! I'm Princika, a CSIT student and
-            aspiring developer who loves technology,
-            creativity and building things.
-          </p>
+    <p>
+      Hi! I'm Princika, a CSIT student and
+      aspiring developer who loves technology,
+      creativity and building things.
+    </p>
 
-          <a href="#projects" className="primary-btn">
-            Explore my work ↗
-          </a>
+    <div className="hero-actions">
+      <a href="#projects" className="primary-btn">
+        Explore my work ↗
+      </a>
+
+      <a
+        href="/resume.html"
+        className="cv-button"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View My CV ↗
+      </a>
+    </div>
+  </div>
+
+  <div className="hero-art">
+    <div className="art-orbit"></div>
+
+    <div className="art-decoration decoration-one">✳</div>
+    <div className="art-decoration decoration-two">✦</div>
+
+    <div className="code-card">
+      <div className="code-header">
+        <div className="code-dots">
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
+        <span>my-world.jsx</span>
+      </div>
 
-        <div className="hero-art">
-          <div className="profile-card">
-            <div className="emoji">👩🏻‍💻</div>
-            <h2>Dream.</h2>
-            <h2>Design.</h2>
-            <h2>Develop.</h2>
-            <p>One line of code at a time ♡</p>
-          </div>
-        </div>
-      </section>
+      <div className="code-content">
+        <p><span>01</span> <b>const</b> me = {'{'}</p>
+        <p><span>02</span> &nbsp; name: <i>'Princika'</i>,</p>
+        <p><span>03</span> &nbsp; role: <i>'Developer'</i>,</p>
+        <p><span>04</span> &nbsp; passion: <i>'Creating'</i></p>
+        <p><span>05</span> {'}'}</p>
+      </div>
+
+      <div className="code-footer">
+        <span>✦ Always learning</span>
+        <span>♡</span>
+      </div>
+    </div>
+
+    <div className="floating-label">
+      <span>✦</span> Currently creating
+    </div>
+  </div>
+</section>
 
       {/* ABOUT */}
       <section className="about" id="about">
@@ -163,5 +200,6 @@ function App() {
     </div>
   )
 }
+
 
 export default App

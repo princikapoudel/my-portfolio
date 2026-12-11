@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Princika | Resume</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f0eb;
+      color: #292929;
+      line-height: 1.6;
+      padding: 35px 15px;
+    }
+
+    .actions {
+      max-width: 850px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .actions button, .actions a {
+      background: #292929;
+      color: white;
+      border: none;
+      padding: 11px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .resume {
+      max-width: 850px;
+      margin: auto;
+      background: white;
+      padding: 55px 65px;
+      box-shadow: 0 8px 35px #00000012;
+    }
+
+    header {
+      border-bottom: 2px solid #292929;
+      padding-bottom: 22px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: 38px;
+      letter-spacing: 2px;
+      margin-bottom: 5px;
+    }
+
+    .role {
+      color: #777;
+      font-size: 15px;
+      margin-bottom: 13px;
+    }
+
+    .contact {
+      font-size: 13px;
+      color: #555;
+      overflow-wrap: anywhere;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-size: 15px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 7px;
+      margin-bottom: 12px;
+    }
+
+    p, li {
+      font-size: 14px;
+      color: #505050;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .item {
+      margin-bottom: 15px;
+    }
+
+    .item h3 {
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+
+    .muted {
+      color: #888;
+      font-size: 13px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .skills span {
+      background: #f1eee9;
+      padding: 7px 12px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .actions {
+        display: none;
+      }
+
+      .resume {
+        box-shadow: none;
+        max-width: 100%;
+        padding: 35px 45px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .resume {
+        padding: 30px 22px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="actions">
+    <a href="/">Back to Portfolio</a>
+    <button onclick="window.print()">Download / Print CV</button>
+  </div>
+
+  <main class="resume">
+
+    <header>
+  <h1>PRINCIKA POUDEL</h1>
+  <p class="role">BSc CSIT Student | Aspiring Developer</p>
+  <p class="contact">
+    Lalitpur, Nepal |
+    Email: princikapoudel738@gmail.com |
+    Portfolio: my-portfolio-ruddy-two-71.vercel.app
+  </p>
+</header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>
+        Motivated BSc CSIT student with an interest in web development
+        and UI design. Familiar with building responsive web interfaces
+        using HTML, CSS, JavaScript and React. Eager to learn new
+        technologies and gain practical experience through projects.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <h3>Bachelor of Science in Computer Science and Information Technology</h3>
+        <p>Nagarjuna College of IT</p>
+        <p class="muted">2025 – Present | Currently in 3rd Semester</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>C / C++</span>
+        <span>Git & GitHub</span>
+        <span>Figma</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <h3>NoteNest – Notes Management Application</h3>
+        <p class="muted">Individual Project</p>
+        <p>
+          Developed a notes management application using React,
+          Vite, JavaScript and Tailwind CSS.
+        </p>
+        <ul>
+          <li>Create, edit and delete notes.</li>
+          <li>Search notes easily.</li>
+          <li>Designed a clean and user-friendly interface.</li>
+        </ul>
+        <p>
+          <strong>GitHub:</strong>
+          github.com/princikapoudel/NoteNest
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Design Experience</h2>
+      <div class="item">
+        <h3>Poster Design – Figma</h3>
+        <p>
+          Created poster designs using Figma and explored basic
+          visual design and layout principles.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interests</h2>
+      <p>Web Development · UI Design · Learning New Technologies</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
