@@ -796,3 +796,28 @@ html {
     transition: none !important;
   }
 }
+.email-link {
+  position: relative;
+}
+
+.email-tooltip {
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.2s ease;
+  pointer-events: none;
+}
+
+.email-link:hover .email-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
